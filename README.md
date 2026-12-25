@@ -82,6 +82,8 @@ Jeśli Unreal jest zainstalowany w innym miejscu, popraw ścieżkę `UE` na pocz
 
 Kod gry jest w `Source/TowerBrawler/Tower`, grafiki w `GameArt`, a dźwięki w `GameSounds`.
 
+
+Gra została stworzona w celach hobbystycznych
 ---
 
 Gra używa Unreal® Engine. Unreal® jest znakiem towarowym lub zastrzeżonym znakiem towarowym Epic Games, Inc. w USA i innych krajach. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. Wszelkie prawa zastrzeżone.
