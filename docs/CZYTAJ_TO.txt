@@ -1,0 +1,35 @@
+﻿TOWER BRAWLER
+=============
+
+JAK URUCHOMIĆ
+1. Wypakuj cały ZIP do zwykłego folderu (nie uruchamiaj gry z wnętrza ZIP-a).
+2. Kliknij TowerBrawler.exe.
+3. Windows może pokazać okno "System Windows ochronił ten komputer", bo gra nie ma płatnego podpisu.
+   Kliknij "Więcej informacji", a potem "Uruchom mimo to".
+4. Jeśli gra poprosi o doinstalowanie składników Microsoftu, zgódź się.
+
+Potrzebny jest Windows 10 lub 11 (64-bit). Unreal Engine nie jest potrzebny.
+
+STEROWANIE
+A / D            ruch
+W                skok
+S                w dół przez platformę
+SPACJA           lina z hakiem
+Lewy przycisk    cios albo strzał (przytrzymaj: mocny atak)
+Prawy przycisk   blok (w ostatniej chwili: parowanie)
+1 2 3 4 5 R      umiejętności
+T                drzewko umiejętności
+Shift            ślizg
+E                rozmowa, sklep, drzwi
+Q                mikstura
+G / V            granaty
+I / J / C        ekwipunek, nowe moce, klasa
+Esc              pauza i ustawienia
+
+Pełny ekran i głośność zmienisz w ustawieniach.
+Pierwszy raz? Na starcie wybierz samouczek.
+Zapis gry leży w %LOCALAPPDATA%\TowerBrawler\Saved\SaveGames.
+
+Gra używa Unreal® Engine. Unreal® jest znakiem towarowym lub zastrzeżonym
+znakiem towarowym Epic Games, Inc. w USA i innych krajach.
+Unreal® Engine, Copyright 1998-2026, Epic Games, Inc. Wszelkie prawa zastrzeżone.
