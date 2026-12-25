@@ -16,11 +16,11 @@ Retro gra 2.5D na Windowsa, zrobiona w C++ w Unreal Engine 5.8. Gra jest po pols
 | --- | --- |
 | ![Walka ze smokiem](docs/gify/3_smok.gif) | ![Walka z krową](docs/gify/4_krowa_soltysa.gif) |
 
-| Wieża na diecie bezglutenowej | Deszcz gratów |
+| Wieża | Deszcz gratów |
 | --- | --- |
 | ![Rozmowa o diecie bezglutenowej](docs/gify/5_dieta_bezglutenowa.gif) | ![Szybkie zdarzenie](docs/gify/6_deszcz_gratow.gif) |
 
-| Wyścig ślimaków | Kota można pogłaskać |
+| Wyścig ślimaków | Głaskanie kota |
 | --- | --- |
 | ![Hazard na ślimakach](docs/gify/7_wyscig_slimakow.gif) | ![Głaskanie kota](docs/gify/8_kot.gif) |
 
